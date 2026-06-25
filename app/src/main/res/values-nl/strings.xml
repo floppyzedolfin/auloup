@@ -43,4 +43,11 @@
     <string name="cancel">Annuleren</string>
     <string name="licenses">Opensourcelicenties</string>
     <string name="call_back">Terugbellen</string>
+    <string name="support">Steunen</string>
+    <string name="support_intro">Au loup! is gratis en vraagt niets voor zichzelf. Wil je iets teruggeven? Steun echte wolven via een van deze Franse verenigingen die hen verdedigen (allemaal oprichtende leden van het collectief CAP Loup):</string>
+    <string name="support_tax" formatted="false">Allemaal online doneren met kaart. In Frankrijk is 66 % van je gift fiscaal aftrekbaar — een gift van € 5 kost je ongeveer € 1,70.</string>
+    <string name="support_org_aspas_desc">Koopt land op om er natuurreservaten van te maken waar jagen verboden is.</string>
+    <string name="support_org_ferus_desc">De specialist in wolven, beren en lynxen; haar vrijwilligers helpen herders hun kuddes te beschermen.</string>
+    <string name="support_org_wwf_desc">De wereldwijde natuur-ngo; oefent invloed uit op het overheidsbeleid om soorten te beschermen.</string>
+    <string name="support_donate">Doneren</string>
 </resources>

@@ -43,4 +43,11 @@
     <string name="cancel">Annuller</string>
     <string name="licenses">Open source-licenser</string>
     <string name="call_back">Ring tilbage</string>
+    <string name="support">Støt</string>
+    <string name="support_intro">Au loup! er gratis og beder ikke om noget for sig selv. Hvis du gerne vil give noget tilbage, så støt rigtige ulve gennem en af disse franske foreninger, der forsvarer dem (alle stiftende medlemmer af kollektivet CAP Loup):</string>
+    <string name="support_tax" formatted="false">Alle modtager donationer online med kort. I Frankrig er 66 % af din gave fradragsberettiget — en donation på 5 € koster dig omkring 1,70 €.</string>
+    <string name="support_org_aspas_desc">Opkøber jord for at omdanne den til naturreservater, hvor jagt er forbudt.</string>
+    <string name="support_org_ferus_desc">Specialisten i ulve, bjørne og los; dens frivillige hjælper hyrder med at beskytte deres flokke.</string>
+    <string name="support_org_wwf_desc">Den verdensomspændende natur-NGO; påvirker den offentlige politik for at beskytte arter.</string>
+    <string name="support_donate">Doner</string>
 </resources>

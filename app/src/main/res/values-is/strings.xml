@@ -43,4 +43,11 @@
     </plurals>
     <string name="licenses">Opin hugbúnaðarleyfi</string>
     <string name="call_back">Hringja til baka</string>
+    <string name="support">Styrkja</string>
+    <string name="support_intro">Au loup! er ókeypis og biður ekki um neitt fyrir sig. Ef þú vilt láta gott af þér leiða skaltu styðja alvöru úlfa í gegnum eitt af þessum frönsku samtökum sem verja þá (öll stofnaðilar að CAP Loup samtökunum):</string>
+    <string name="support_tax" formatted="false">Öll taka við framlögum á netinu með korti. Í Frakklandi eru 66% af framlagi þínu frádráttarbær frá skatti — 5 € framlag kostar þig um 1,70 €.</string>
+    <string name="support_org_aspas_desc">Kaupir upp land til að breyta í friðlönd þar sem veiðar eru bannaðar.</string>
+    <string name="support_org_ferus_desc">Sérfræðingurinn í úlfum, björnum og gaupum; sjálfboðaliðar þeirra aðstoða fjárhirða við að vernda hjarðir sínar.</string>
+    <string name="support_org_wwf_desc">Náttúruverndarsamtök um allan heim; hafa áhrif á opinbera stefnu til að vernda tegundir.</string>
+    <string name="support_donate">Gefa framlag</string>
 </resources>

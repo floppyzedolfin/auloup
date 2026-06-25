@@ -46,4 +46,11 @@
     <string name="cancel">Anulează</string>
     <string name="licenses">Licențe open-source</string>
     <string name="call_back">Sună înapoi</string>
+    <string name="support">Susține</string>
+    <string name="support_intro">Au loup! este gratuită și nu cere nimic pentru ea însăși. Dacă vrei să dai ceva înapoi, susține lupi adevărați prin una dintre aceste asociații franceze care îi apără (toate membre fondatoare ale colectivului CAP Loup):</string>
+    <string name="support_tax" formatted="false">Toate acceptă donații online cu cardul. În Franța, 66 % din donația ta este deductibilă fiscal — o donație de 5 € te costă aproximativ 1,70 €.</string>
+    <string name="support_org_aspas_desc">Cumpără terenuri pentru a le transforma în rezervații naturale, unde vânătoarea este interzisă.</string>
+    <string name="support_org_ferus_desc">Specialista în lupi, urși și râși; voluntarii ei îi ajută pe ciobani să-și protejeze turmele.</string>
+    <string name="support_org_wwf_desc">ONG-ul mondial pentru natură; influențează politicile publice pentru protejarea speciilor.</string>
+    <string name="support_donate">Donează</string>
 </resources>

@@ -52,6 +52,13 @@
     <string name="theme_light">Light</string>
     <string name="theme_dark">Dark</string>
     <string name="licenses">Open-source licenses</string>
+    <string name="support">Support</string>
+    <string name="support_intro">Au loup! is free and asks nothing for itself. If you\'d like to give back, support real wolves through one of these French associations that defend them (all founding members of the CAP Loup collective):</string>
+    <string name="support_tax" formatted="false">All donate online by card. In France, 66% of your gift is tax-deductible — a €5 donation costs you about €1.70.</string>
+    <string name="support_org_aspas_desc">Buys up land to turn into wildlife reserves where hunting is banned.</string>
+    <string name="support_org_ferus_desc">The specialist for wolves, bears and lynx; its volunteers help shepherds protect their flocks.</string>
+    <string name="support_org_wwf_desc">The worldwide nature NGO; pushes public policy to protect species.</string>
+    <string name="support_donate">Donate</string>
     <string name="clear_history">Clear blocked-call history</string>
     <string name="clear_history_confirm">Delete the entire blocked-call history? Your blocking filters are kept. This can\'t be undone.</string>
     <string name="cancel">Cancel</string>

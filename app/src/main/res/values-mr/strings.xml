@@ -43,4 +43,11 @@
     <string name="cancel">रद्द करा</string>
     <string name="licenses">ओपन-सोर्स परवाने</string>
     <string name="call_back">परत कॉल करा</string>
+    <string name="support">पाठिंबा द्या</string>
+    <string name="support_intro">Au loup! मोफत आहे आणि स्वतःसाठी काहीही मागत नाही. तुम्हाला काही परत द्यायचे असेल, तर लांडग्यांचे रक्षण करणाऱ्या या फ्रेंच संस्थांपैकी एकाद्वारे खऱ्या लांडग्यांना पाठिंबा द्या (सर्व CAP Loup या समूहाच्या संस्थापक सदस्य आहेत):</string>
+    <string name="support_tax" formatted="false">सर्व ऑनलाइन कार्डाने देणगी स्वीकारतात. फ्रान्समध्ये तुमच्या देणगीच्या 66% रक्कम करातून वजा होते — €5 च्या देणगीसाठी तुम्हाला सुमारे €1.70 खर्च येतो.</string>
+    <string name="support_org_aspas_desc">शिकारीस बंदी असलेली वन्यजीव अभयारण्ये बनवण्यासाठी जमीन विकत घेते.</string>
+    <string name="support_org_ferus_desc">लांडगे, अस्वल आणि लिंक्स यांची तज्ज्ञ; तिचे स्वयंसेवक मेंढपाळांना त्यांचे कळप सुरक्षित ठेवण्यास मदत करतात.</string>
+    <string name="support_org_wwf_desc">जागतिक निसर्ग एनजीओ; प्रजातींचे रक्षण करण्यासाठी सार्वजनिक धोरणांवर प्रभाव टाकते.</string>
+    <string name="support_donate">देणगी द्या</string>
 </resources>

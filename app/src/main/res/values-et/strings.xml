@@ -43,4 +43,11 @@
     <string name="cancel">Tühista</string>
     <string name="licenses">Avatud lähtekoodi litsentsid</string>
     <string name="call_back">Helista tagasi</string>
+    <string name="support">Toeta</string>
+    <string name="support_intro">Au loup! on tasuta ega küsi enda jaoks midagi. Kui soovid midagi tagasi anda, toeta päris hunte ühe nende Prantsuse ühenduse kaudu, kes neid kaitsevad (kõik on kollektiivi CAP Loup asutajaliikmed):</string>
+    <string name="support_tax" formatted="false">Kõigile saab annetada veebis kaardiga. Prantsusmaal on 66 % sinu annetusest maksuvaba — 5 € suurune annetus läheb sulle maksma umbes 1,70 €.</string>
+    <string name="support_org_aspas_desc">Ostab maad, et muuta see jahipidamise eest kaitstud looduskaitsealadeks.</string>
+    <string name="support_org_ferus_desc">Huntide, karude ja ilveste asjatundja; tema vabatahtlikud aitavad karjustel oma karju kaitsta.</string>
+    <string name="support_org_wwf_desc">Ülemaailmne looduskaitse vabaühendus; mõjutab avalikku poliitikat liikide kaitsmiseks.</string>
+    <string name="support_donate">Anneta</string>
 </resources>

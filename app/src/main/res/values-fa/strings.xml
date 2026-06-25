@@ -43,4 +43,11 @@
     <string name="cancel">لغو</string>
     <string name="licenses">مجوزهای متن‌باز</string>
     <string name="call_back">تماس مجدد</string>
+    <string name="support">حمایت</string>
+    <string name="support_intro">Au loup! رایگان است و برای خودش چیزی نمی‌خواهد. اگر می‌خواهید کمکی کنید، از گرگ‌های واقعی از طریق یکی از این انجمن‌های فرانسوی که از آن‌ها دفاع می‌کنند حمایت کنید (همگی از اعضای بنیان‌گذار ائتلاف CAP Loup):</string>
+    <string name="support_tax" formatted="false">همه آنلاین و با کارت اهدا را می‌پذیرند. در فرانسه، ۶۶ درصد از کمک شما از مالیات کسر می‌شود — یک کمک ۵ یورویی حدود ۱٫۷۰ یورو برای شما هزینه دارد.</string>
+    <string name="support_org_aspas_desc">زمین می‌خرد تا آن را به ذخیره‌گاه‌های حیات‌وحش تبدیل کند که شکار در آن‌ها ممنوع است.</string>
+    <string name="support_org_ferus_desc">متخصص گرگ، خرس و سیاه‌گوش؛ داوطلبانش به چوپانان کمک می‌کنند تا از گله‌های خود محافظت کنند.</string>
+    <string name="support_org_wwf_desc">سازمان غیردولتی جهانی طبیعت؛ بر سیاست‌های عمومی برای حفاظت از گونه‌ها تأثیر می‌گذارد.</string>
+    <string name="support_donate">اهدای کمک</string>
 </resources>

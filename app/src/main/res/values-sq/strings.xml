@@ -43,4 +43,11 @@
     <string name="cancel">Anulo</string>
     <string name="licenses">Licenca me burim të hapur</string>
     <string name="call_back">Telefono përsëri</string>
+    <string name="support">Mbështet</string>
+    <string name="support_intro">Au loup! është falas dhe nuk kërkon asgjë për vete. Nëse doni të ktheni diçka, mbështetni ujqër të vërtetë përmes njërës prej këtyre shoqatave franceze që i mbrojnë (të gjitha anëtare themeluese të kolektivit CAP Loup):</string>
+    <string name="support_tax" formatted="false">Të gjitha pranojnë dhurime online me kartë. Në Francë, 66 % e dhurimit tuaj zbritet nga taksat — një dhurim prej 5 € ju kushton rreth 1,70 €.</string>
+    <string name="support_org_aspas_desc">Blen toka për t\'i kthyer në rezervate të jetës së egër, ku gjuetia është e ndaluar.</string>
+    <string name="support_org_ferus_desc">Specialistja për ujqërit, arinjtë dhe rrëqebullat; vullnetarët e saj ndihmojnë barinjtë të mbrojnë tufat.</string>
+    <string name="support_org_wwf_desc">OJQ-ja botërore e natyrës; ndikon te politikat publike për të mbrojtur speciet.</string>
+    <string name="support_donate">Dhuro</string>
 </resources>

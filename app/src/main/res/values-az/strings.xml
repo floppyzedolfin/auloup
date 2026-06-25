@@ -43,4 +43,11 @@
     <string name="cancel">Ləğv et</string>
     <string name="licenses">Açıq mənbə lisenziyaları</string>
     <string name="call_back">Geri zəng et</string>
+    <string name="support">Dəstək</string>
+    <string name="support_intro">Au loup! pulsuzdur və özü üçün heç nə istəmir. Əvəzini qaytarmaq istəyirsinizsə, onları müdafiə edən bu Fransız təşkilatlarından biri vasitəsilə əsl canavarları dəstəkləyin (hamısı CAP Loup kollektivinin təsisçi üzvüdür):</string>
+    <string name="support_tax" formatted="false">Hamısı kartla onlayn ianəni qəbul edir. Fransada ianənizin 66%-i vergidən çıxılır — €5-lıq ianə sizə təxminən €1,70-ə başa gəlir.</string>
+    <string name="support_org_aspas_desc">Ovçuluğun qadağan olunduğu vəhşi təbiət qoruqlarına çevirmək üçün torpaq sahələri alır.</string>
+    <string name="support_org_ferus_desc">Canavar, ayı və vaşaq üzrə mütəxəssis; könüllüləri çobanlara sürülərini qorumaqda kömək edir.</string>
+    <string name="support_org_wwf_desc">Dünya miqyaslı təbiət QHT-si; növləri qorumaq üçün dövlət siyasətinə təsir göstərir.</string>
+    <string name="support_donate">İanə et</string>
 </resources>

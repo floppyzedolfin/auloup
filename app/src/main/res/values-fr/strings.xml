@@ -44,6 +44,13 @@
     <string name="theme_light">Clair</string>
     <string name="theme_dark">Sombre</string>
     <string name="licenses">Licences open source</string>
+    <string name="support">Soutenir</string>
+    <string name="support_intro">Au loup! est gratuite et ne demande rien pour elle-même. Si vous voulez aider, soutenez de vrais loups via l\'une de ces associations françaises qui les défendent (toutes membres fondatrices du collectif CAP Loup) :</string>
+    <string name="support_tax" formatted="false">Don en ligne par carte. En France, 66 % de votre don est déductible des impôts — un don de 5 € vous coûte environ 1,70 €.</string>
+    <string name="support_org_aspas_desc">Achète des terrains pour en faire des réserves de vie sauvage, interdites de chasse.</string>
+    <string name="support_org_ferus_desc">La spécialiste du loup, de l\'ours et du lynx ; ses bénévoles épaulent les bergers pour protéger les troupeaux.</string>
+    <string name="support_org_wwf_desc">L\'ONG mondiale de la nature ; pèse sur les politiques publiques pour protéger les espèces.</string>
+    <string name="support_donate">Faire un don</string>
     <string name="clear_history">Effacer l\'historique des appels</string>
     <string name="clear_history_confirm">Supprimer tout l\'historique des appels bloqués ? Vos filtres de blocage sont conservés. Action irréversible.</string>
     <string name="cancel">Annuler</string>

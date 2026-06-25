@@ -43,4 +43,11 @@
     <string name="cancel">Khansela</string>
     <string name="licenses">Amalayisense omthombo ovulekile</string>
     <string name="call_back">Shayela emuva</string>
+    <string name="support">Sekela</string>
+    <string name="support_intro">I-Au loup! imahhala futhi ayiceli lutho ngokwayo. Uma ufuna ukubuyisela, sekela izimpisi zangempela ngenye yalezi zinhlangano zaseFrance ezizivikelayo (zonke ziyizizinda ezasungula inhlangano i-CAP Loup):</string>
+    <string name="support_tax" formatted="false">Zonke zamukela iminikelo nge-inthanethi ngekhadi. EFrance, u-66% womnikelo wakho uyancishiswa enteleni — umnikelo we-€5 ukubiza cishe i-€1.70.</string>
+    <string name="support_org_aspas_desc">Ithenga umhlaba ukuze iwuguqule ube yizindawo zokongiwa kwezilwane zasendle lapho ukuzingela kuvinjelwe khona.</string>
+    <string name="support_org_ferus_desc">Uchwepheshe wezimpisi, amabhere ne-lynx; amavolontiya ayo asiza abelusi ukuvikela imihlambi yabo.</string>
+    <string name="support_org_wwf_desc">Inhlangano yomhlaba wonke yemvelo engekho ngaphansi kukahulumeni; iphusha izinqubomgomo zomphakathi ukuvikela izinhlobo zezilwane.</string>
+    <string name="support_donate">Nikela</string>
 </resources>

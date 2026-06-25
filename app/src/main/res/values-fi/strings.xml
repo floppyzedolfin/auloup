@@ -43,4 +43,11 @@
     <string name="cancel">Peruuta</string>
     <string name="licenses">Avoimen lähdekoodin lisenssit</string>
     <string name="call_back">Soita takaisin</string>
+    <string name="support">Tue</string>
+    <string name="support_intro">Au loup! on ilmainen eikä pyydä itselleen mitään. Jos haluat antaa jotain takaisin, tue oikeita susia jonkin näiden niitä puolustavien ranskalaisten järjestöjen kautta (kaikki CAP Loup -yhteenliittymän perustajajäseniä):</string>
+    <string name="support_tax" formatted="false">Kaikille voi lahjoittaa verkossa kortilla. Ranskassa 66 % lahjoituksestasi on verovähennyskelpoista — 5 €:n lahjoitus maksaa sinulle noin 1,70 €.</string>
+    <string name="support_org_aspas_desc">Ostaa maata muuttaakseen sen luonnonsuojelualueiksi, joilla metsästys on kielletty.</string>
+    <string name="support_org_ferus_desc">Susien, karhujen ja ilvesten asiantuntija; sen vapaaehtoiset auttavat paimenia suojelemaan laumojaan.</string>
+    <string name="support_org_wwf_desc">Maailmanlaajuinen luonnon järjestö; vaikuttaa julkiseen politiikkaan lajien suojelemiseksi.</string>
+    <string name="support_donate">Lahjoita</string>
 </resources>

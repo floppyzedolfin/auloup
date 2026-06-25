@@ -43,4 +43,11 @@
     <string name="cancel">Cancelar</string>
     <string name="licenses">Licenças de código aberto</string>
     <string name="call_back">Ligar de volta</string>
+    <string name="support">Apoiar</string>
+    <string name="support_intro">O Au loup! é gratuito e não pede nada para si mesmo. Se você quiser retribuir, apoie lobos de verdade por meio de uma destas associações francesas que os defendem (todas membros fundadoras do coletivo CAP Loup):</string>
+    <string name="support_tax" formatted="false">Todas aceitam doações on-line por cartão. Na França, 66 % da sua doação é dedutível do imposto — uma doação de 5 € custa cerca de 1,70 € para você.</string>
+    <string name="support_org_aspas_desc">Compra terrenos para transformá-los em reservas de vida selvagem, onde a caça é proibida.</string>
+    <string name="support_org_ferus_desc">A especialista em lobos, ursos e linces; seus voluntários ajudam os pastores a proteger seus rebanhos.</string>
+    <string name="support_org_wwf_desc">A ONG mundial da natureza; influencia as políticas públicas para proteger as espécies.</string>
+    <string name="support_donate">Doar</string>
 </resources>

@@ -43,4 +43,11 @@
     <string name="cancel">Άκυρο</string>
     <string name="licenses">Άδειες ανοιχτού κώδικα</string>
     <string name="call_back">Επανάκληση</string>
+    <string name="support">Στήριξη</string>
+    <string name="support_intro">Το Au loup! είναι δωρεάν και δεν ζητά τίποτα για τον εαυτό του. Αν θέλετε να προσφέρετε κάτι, στηρίξτε πραγματικούς λύκους μέσω μίας από αυτές τις γαλλικές οργανώσεις που τους υπερασπίζονται (όλες ιδρυτικά μέλη της συλλογικότητας CAP Loup):</string>
+    <string name="support_tax" formatted="false">Όλες δέχονται δωρεές online με κάρτα. Στη Γαλλία, το 66 % της δωρεάς σας εκπίπτει από τον φόρο — μια δωρεά 5 € σας κοστίζει περίπου 1,70 €.</string>
+    <string name="support_org_aspas_desc">Αγοράζει εκτάσεις γης για να τις μετατρέψει σε καταφύγια άγριας ζωής όπου απαγορεύεται το κυνήγι.</string>
+    <string name="support_org_ferus_desc">Η ειδική για τους λύκους, τις αρκούδες και τους λύγκες· οι εθελοντές της βοηθούν τους βοσκούς να προστατεύουν τα κοπάδια τους.</string>
+    <string name="support_org_wwf_desc">Η παγκόσμια ΜΚΟ για τη φύση· πιέζει τις δημόσιες πολιτικές για την προστασία των ειδών.</string>
+    <string name="support_donate">Κάντε δωρεά</string>
 </resources>

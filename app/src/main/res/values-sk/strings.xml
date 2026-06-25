@@ -49,4 +49,11 @@
     <string name="cancel">Zrušiť</string>
     <string name="licenses">Licencie open source</string>
     <string name="call_back">Zavolať späť</string>
+    <string name="support">Podporiť</string>
+    <string name="support_intro">Au loup! je zadarmo a nič nežiada pre seba. Ak chcete niečo vrátiť, podporte skutočné vlky prostredníctvom jedného z týchto francúzskych združení, ktoré ich bránia (všetky sú zakladajúcimi členmi kolektívu CAP Loup):</string>
+    <string name="support_tax" formatted="false">Všetky prijímajú dary online kartou. Vo Francúzsku je 66 % vášho daru odpočítateľné z daní — dar 5 € vás stojí približne 1,70 €.</string>
+    <string name="support_org_aspas_desc">Vykupuje pozemky, aby z nich vytvorila prírodné rezervácie, kde je lov zakázaný.</string>
+    <string name="support_org_ferus_desc">Špecialistka na vlky, medvede a rysy; jej dobrovoľníci pomáhajú pastierom chrániť stáda.</string>
+    <string name="support_org_wwf_desc">Svetová ochranárska organizácia; ovplyvňuje verejné politiky v záujme ochrany druhov.</string>
+    <string name="support_donate">Darovať</string>
 </resources>

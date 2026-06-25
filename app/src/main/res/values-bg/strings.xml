@@ -43,4 +43,11 @@
     <string name="cancel">Отказ</string>
     <string name="licenses">Лицензи с отворен код</string>
     <string name="call_back">Обратно обаждане</string>
+    <string name="support">Подкрепа</string>
+    <string name="support_intro">Au loup! е безплатно и не иска нищо за себе си. Ако искате да дадете нещо в замяна, подкрепете истинските вълци чрез някоя от тези френски асоциации, които ги защитават (всички основателки на колектива CAP Loup):</string>
+    <string name="support_tax" formatted="false">Всички приемат дарения онлайн с карта. Във Франция 66% от дарението ви се приспадат от данъците — дарение от 5 € ви струва около 1,70 €.</string>
+    <string name="support_org_aspas_desc">Изкупува земи, за да ги превърне в резервати за дивата природа, в които ловът е забранен.</string>
+    <string name="support_org_ferus_desc">Специалистът по вълци, мечки и рисове; доброволците ѝ помагат на овчарите да опазват стадата си.</string>
+    <string name="support_org_wwf_desc">Световната природозащитна НПО; влияе върху обществените политики за опазване на видовете.</string>
+    <string name="support_donate">Дарете</string>
 </resources>

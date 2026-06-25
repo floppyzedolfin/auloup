@@ -49,4 +49,11 @@
     <string name="cancel">Скасувати</string>
     <string name="licenses">Ліцензії з відкритим кодом</string>
     <string name="call_back">Передзвонити</string>
+    <string name="support">Підтримати</string>
+    <string name="support_intro">Au loup! безкоштовний і нічого не просить для себе. Якщо ви хочете віддячити, підтримайте справжніх вовків через одну з цих французьких асоціацій, які їх захищають (усі — засновники колективу CAP Loup):</string>
+    <string name="support_tax" formatted="false">Усі приймають пожертви онлайн карткою. У Франції 66% вашого внеску не оподатковується — пожертва 5 € коштує вам близько 1,70 €.</string>
+    <string name="support_org_aspas_desc">Викуповує землі, щоб перетворити їх на заповідники дикої природи, де полювання заборонено.</string>
+    <string name="support_org_ferus_desc">Спеціаліст із вовків, ведмедів і рисей; її волонтери допомагають пастухам захищати отари.</string>
+    <string name="support_org_wwf_desc">Всесвітня природоохоронна організація; впливає на державну політику задля захисту видів.</string>
+    <string name="support_donate">Зробити внесок</string>
 </resources>

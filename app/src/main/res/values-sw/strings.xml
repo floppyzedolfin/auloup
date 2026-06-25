@@ -43,4 +43,11 @@
     <string name="cancel">Ghairi</string>
     <string name="licenses">Leseni za chanzo huria</string>
     <string name="call_back">Piga simu tena</string>
+    <string name="support">Saidia</string>
+    <string name="support_intro">Au loup! ni bure na haiombi chochote kwa ajili yake. Ukitaka kurudisha, saidia mbwa-mwitu halisi kupitia mojawapo ya mashirika haya ya Kifaransa yanayowatetea (yote ni waanzilishi wa muungano wa CAP Loup):</string>
+    <string name="support_tax" formatted="false">Wote hupokea michango mtandaoni kwa kadi. Nchini Ufaransa, 66% ya mchango wako huondolewa kodini — mchango wa €5 unakugharimu takriban €1.70.</string>
+    <string name="support_org_aspas_desc">Hununua ardhi kuibadilisha kuwa hifadhi za wanyamapori ambapo uwindaji umepigwa marufuku.</string>
+    <string name="support_org_ferus_desc">Mtaalamu wa mbwa-mwitu, dubu na simbamarara; wajitoleaji wake huwasaidia wachungaji kulinda mifugo yao.</string>
+    <string name="support_org_wwf_desc">Shirika la kimataifa la mazingira; husukuma sera za umma ili kulinda viumbe.</string>
+    <string name="support_donate">Changia</string>
 </resources>

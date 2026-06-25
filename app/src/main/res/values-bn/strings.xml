@@ -43,4 +43,11 @@
     <string name="cancel">বাতিল</string>
     <string name="licenses">ওপেন-সোর্স লাইসেন্স</string>
     <string name="call_back">ফিরতি কল করুন</string>
+    <string name="support">সহায়তা</string>
+    <string name="support_intro">Au loup! বিনামূল্যের এবং নিজের জন্য কিছুই চায় না। আপনি যদি কিছু ফিরিয়ে দিতে চান, তাহলে নেকড়েদের রক্ষাকারী এই ফরাসি সংস্থাগুলির একটির মাধ্যমে সত্যিকারের নেকড়েদের সহায়তা করুন (সবাই CAP Loup জোটের প্রতিষ্ঠাতা সদস্য):</string>
+    <string name="support_tax" formatted="false">সবাই কার্ডের মাধ্যমে অনলাইনে দান গ্রহণ করে। ফ্রান্সে আপনার দানের ৬৬% কর থেকে বাদ যায় — €৫ দানে আপনার খরচ হয় প্রায় €১.৭০।</string>
+    <string name="support_org_aspas_desc">জমি কিনে নেয় যাতে সেগুলিকে বন্যপ্রাণী সংরক্ষণাগারে পরিণত করা যায় যেখানে শিকার নিষিদ্ধ।</string>
+    <string name="support_org_ferus_desc">নেকড়ে, ভালুক ও লিংক্সের বিশেষজ্ঞ; এর স্বেচ্ছাসেবকরা মেষপালকদের তাদের পাল রক্ষায় সাহায্য করে।</string>
+    <string name="support_org_wwf_desc">বিশ্বব্যাপী প্রকৃতি বিষয়ক এনজিও; প্রজাতি রক্ষায় সরকারি নীতিতে প্রভাব ফেলে।</string>
+    <string name="support_donate">দান করুন</string>
 </resources>

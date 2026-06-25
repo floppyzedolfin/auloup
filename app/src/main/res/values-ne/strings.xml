@@ -43,4 +43,11 @@
     <string name="cancel">रद्द गर्नुहोस्</string>
     <string name="licenses">खुला स्रोत इजाजतपत्रहरू</string>
     <string name="call_back">फिर्ता कल गर्नुहोस्</string>
+    <string name="support">सहयोग गर्नुहोस्</string>
+    <string name="support_intro">Au loup! निःशुल्क छ र आफ्ना लागि केही माग्दैन। तपाईं केही फिर्ता दिन चाहनुहुन्छ भने, ब्वाँसाहरूको रक्षा गर्ने यी फ्रान्सेली संघहरूमध्ये एकमार्फत साँचो ब्वाँसाहरूलाई सहयोग गर्नुहोस् (सबै CAP Loup समूहका संस्थापक सदस्य हुन्):</string>
+    <string name="support_tax" formatted="false">सबैले कार्डबाट अनलाइन दान स्वीकार गर्छन्। फ्रान्समा तपाईंको दानको 66% कर कट्टी हुन्छ — €5 को दानले तपाईंलाई लगभग €1.70 मात्र खर्च लाग्छ।</string>
+    <string name="support_org_aspas_desc">सिकार निषेध गरिएका वन्यजन्तु आरक्षहरू बनाउन जमिन किन्छ।</string>
+    <string name="support_org_ferus_desc">ब्वाँसा, भालु र लिंक्सको विशेषज्ञ; यसका स्वयंसेवकहरूले गोठालाहरूलाई आफ्ना बगालहरू जोगाउन सहयोग गर्छन्।</string>
+    <string name="support_org_wwf_desc">विश्वव्यापी प्रकृति एनजीओ; प्रजातिहरूको रक्षा गर्न सार्वजनिक नीतिमा प्रभाव पार्छ।</string>
+    <string name="support_donate">दान गर्नुहोस्</string>
 </resources>

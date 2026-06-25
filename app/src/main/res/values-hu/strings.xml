@@ -43,4 +43,11 @@
     <string name="cancel">Mégse</string>
     <string name="licenses">Nyílt forráskódú licencek</string>
     <string name="call_back">Visszahívás</string>
+    <string name="support">Támogatás</string>
+    <string name="support_intro">A Au loup! ingyenes, és semmit sem kér magának. Ha szeretnél viszonozni valamit, támogasd a valódi farkasokat ezeknek az őket védő francia egyesületeknek az egyikén keresztül (mind a CAP Loup kollektíva alapító tagjai):</string>
+    <string name="support_tax" formatted="false">Mindegyiknél adományozhatsz online, kártyával. Franciaországban az adományod 66 %-a adóból leírható — egy 5 €-s adomány nagyjából 1,70 €-ba kerül neked.</string>
+    <string name="support_org_aspas_desc">Földterületeket vásárol fel, hogy vadrezervátumokká alakítsa őket, ahol tilos a vadászat.</string>
+    <string name="support_org_ferus_desc">A farkasok, medvék és hiúzok szakértője; önkéntesei segítenek a pásztoroknak megvédeni a nyájaikat.</string>
+    <string name="support_org_wwf_desc">A világméretű természetvédelmi civil szervezet; a fajok védelméért hat a közpolitikára.</string>
+    <string name="support_donate">Adományozás</string>
 </resources>

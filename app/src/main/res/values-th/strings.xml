@@ -40,4 +40,11 @@
     <string name="cancel">ยกเลิก</string>
     <string name="licenses">สัญญาอนุญาตโอเพนซอร์ส</string>
     <string name="call_back">โทรกลับ</string>
+    <string name="support">สนับสนุน</string>
+    <string name="support_intro">Au loup! ใช้งานฟรีและไม่ขอสิ่งใดเพื่อตัวเอง หากคุณอยากตอบแทน โปรดสนับสนุนหมาป่าตัวจริงผ่านหนึ่งในสมาคมฝรั่งเศสเหล่านี้ที่ปกป้องพวกมัน (ทั้งหมดเป็นสมาชิกผู้ก่อตั้งกลุ่ม CAP Loup):</string>
+    <string name="support_tax" formatted="false">ทั้งหมดรับบริจาคออนไลน์ด้วยบัตร ในประเทศฝรั่งเศส 66% ของเงินบริจาคของคุณสามารถนำไปหักภาษีได้ — การบริจาค €5 จะมีค่าใช้จ่ายจริงประมาณ €1.70</string>
+    <string name="support_org_aspas_desc">ซื้อที่ดินเพื่อเปลี่ยนเป็นเขตอนุรักษ์สัตว์ป่าที่ห้ามล่าสัตว์</string>
+    <string name="support_org_ferus_desc">ผู้เชี่ยวชาญด้านหมาป่า หมี และลิงซ์ อาสาสมัครของสมาคมช่วยคนเลี้ยงแกะปกป้องฝูงสัตว์ของพวกเขา</string>
+    <string name="support_org_wwf_desc">องค์กรพัฒนาเอกชนด้านธรรมชาติระดับโลก ผลักดันนโยบายสาธารณะเพื่อปกป้องสายพันธุ์ต่าง ๆ</string>
+    <string name="support_donate">บริจาค</string>
 </resources>

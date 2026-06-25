@@ -40,4 +40,11 @@
     <string name="cancel">取消</string>
     <string name="licenses">開源授權</string>
     <string name="call_back">回撥</string>
+    <string name="support">支持</string>
+    <string name="support_intro">Au loup! 完全免費，不為自己索取任何回報。如果您願意回饋，請透過以下這些保護狼的法國協會之一支持真正的狼（它們都是 CAP Loup 聯盟的創始成員）：</string>
+    <string name="support_tax" formatted="false">均可透過信用卡線上捐款。在法國，您捐款的 66% 可抵稅——捐 5 €，實際只花費您約 1.70 €。</string>
+    <string name="support_org_aspas_desc">購買土地，將其改造為禁止狩獵的野生動物保護區。</string>
+    <string name="support_org_ferus_desc">專注於狼、熊和猞猁的協會；其志工協助牧民保護畜群。</string>
+    <string name="support_org_wwf_desc">全球性的自然保護組織；推動公共政策以保護物種。</string>
+    <string name="support_donate">捐款</string>
 </resources>

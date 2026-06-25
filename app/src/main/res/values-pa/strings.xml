@@ -43,4 +43,11 @@
     <string name="cancel">ਰੱਦ ਕਰੋ</string>
     <string name="licenses">ਓਪਨ-ਸੋਰਸ ਲਾਇਸੰਸ</string>
     <string name="call_back">ਵਾਪਸ ਕਾਲ ਕਰੋ</string>
+    <string name="support">ਸਹਿਯੋਗ ਕਰੋ</string>
+    <string name="support_intro">Au loup! ਮੁਫ਼ਤ ਹੈ ਅਤੇ ਆਪਣੇ ਲਈ ਕੁਝ ਨਹੀਂ ਮੰਗਦੀ। ਜੇ ਤੁਸੀਂ ਕੁਝ ਵਾਪਸ ਦੇਣਾ ਚਾਹੁੰਦੇ ਹੋ, ਤਾਂ ਬਘਿਆੜਾਂ ਦੀ ਰਾਖੀ ਕਰਨ ਵਾਲੀਆਂ ਇਹਨਾਂ ਫ੍ਰਾਂਸੀਸੀ ਸੰਸਥਾਵਾਂ ਵਿੱਚੋਂ ਕਿਸੇ ਇੱਕ ਰਾਹੀਂ ਅਸਲ ਬਘਿਆੜਾਂ ਦਾ ਸਹਿਯੋਗ ਕਰੋ (ਸਾਰੀਆਂ CAP Loup ਸਮੂਹ ਦੀਆਂ ਸੰਸਥਾਪਕ ਮੈਂਬਰ ਹਨ):</string>
+    <string name="support_tax" formatted="false">ਸਾਰੀਆਂ ਕਾਰਡ ਨਾਲ ਆਨਲਾਈਨ ਦਾਨ ਸਵੀਕਾਰ ਕਰਦੀਆਂ ਹਨ। ਫ੍ਰਾਂਸ ਵਿੱਚ, ਤੁਹਾਡੇ ਦਾਨ ਦਾ 66% ਟੈਕਸ ਵਿੱਚੋਂ ਕੱਟਿਆ ਜਾ ਸਕਦਾ ਹੈ — €5 ਦੇ ਦਾਨ ਉੱਤੇ ਤੁਹਾਨੂੰ ਲਗਭਗ €1.70 ਖਰਚ ਆਉਂਦਾ ਹੈ।</string>
+    <string name="support_org_aspas_desc">ਜ਼ਮੀਨ ਖਰੀਦ ਕੇ ਉਸ ਨੂੰ ਜੰਗਲੀ ਜੀਵ ਰਾਖਵੇਂ ਖੇਤਰਾਂ ਵਿੱਚ ਬਦਲਦੀ ਹੈ ਜਿੱਥੇ ਸ਼ਿਕਾਰ ਮਨ੍ਹਾ ਹੈ।</string>
+    <string name="support_org_ferus_desc">ਬਘਿਆੜਾਂ, ਰਿੱਛਾਂ ਅਤੇ ਲਿੰਕਸ ਦੀ ਮਾਹਰ; ਇਸ ਦੇ ਵਲੰਟੀਅਰ ਚਰਵਾਹਿਆਂ ਨੂੰ ਆਪਣੇ ਇੱਜੜਾਂ ਦੀ ਰਾਖੀ ਕਰਨ ਵਿੱਚ ਮਦਦ ਕਰਦੇ ਹਨ।</string>
+    <string name="support_org_wwf_desc">ਦੁਨੀਆ ਭਰ ਦੀ ਕੁਦਰਤ ਐਨਜੀਓ; ਪ੍ਰਜਾਤੀਆਂ ਦੀ ਰਾਖੀ ਲਈ ਜਨਤਕ ਨੀਤੀਆਂ ਉੱਤੇ ਅਸਰ ਪਾਉਂਦੀ ਹੈ।</string>
+    <string name="support_donate">ਦਾਨ ਕਰੋ</string>
 </resources>

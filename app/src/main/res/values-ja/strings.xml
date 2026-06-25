@@ -40,4 +40,11 @@
     <string name="cancel">キャンセル</string>
     <string name="licenses">オープンソースライセンス</string>
     <string name="call_back">折り返し発信</string>
+    <string name="support">応援する</string>
+    <string name="support_intro">Au loup! は無料で、見返りは一切求めません。もし何かお返しをしたいなら、オオカミを守る次のフランスの団体（いずれも CAP Loup 連合の創設メンバー）を通じて、本物のオオカミを支援してください。</string>
+    <string name="support_tax" formatted="false">いずれもカードでオンライン寄付ができます。フランスでは寄付額の66%が税控除の対象となり、5 € の寄付の自己負担は約1.70 € です。</string>
+    <string name="support_org_aspas_desc">土地を買い取り、狩猟禁止の野生生物保護区にしています。</string>
+    <string name="support_org_ferus_desc">オオカミ、クマ、オオヤマネコの専門団体。ボランティアが羊飼いの家畜の保護を支援しています。</string>
+    <string name="support_org_wwf_desc">世界規模の自然保護NGO。種を守るために公共政策へ働きかけています。</string>
+    <string name="support_donate">寄付する</string>
 </resources>

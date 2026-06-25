@@ -40,4 +40,11 @@
     <string name="cancel">Batal</string>
     <string name="licenses">Lisensi sumber terbuka</string>
     <string name="call_back">Telepon balik</string>
+    <string name="support">Dukung</string>
+    <string name="support_intro">Au loup! gratis dan tidak meminta apa pun untuk dirinya sendiri. Jika Anda ingin memberi sesuatu kembali, dukunglah serigala sungguhan melalui salah satu asosiasi Prancis berikut yang membela mereka (semuanya anggota pendiri kolektif CAP Loup):</string>
+    <string name="support_tax" formatted="false">Semua menerima donasi daring dengan kartu. Di Prancis, 66% dari sumbangan Anda dapat dikurangkan dari pajak — donasi €5 hanya menelan biaya sekitar €1,70.</string>
+    <string name="support_org_aspas_desc">Membeli lahan untuk dijadikan suaka margasatwa tempat perburuan dilarang.</string>
+    <string name="support_org_ferus_desc">Spesialis serigala, beruang, dan lynx; para relawannya membantu para gembala melindungi ternak mereka.</string>
+    <string name="support_org_wwf_desc">LSM alam sedunia; mendorong kebijakan publik untuk melindungi spesies.</string>
+    <string name="support_donate">Donasi</string>
 </resources>

@@ -49,4 +49,11 @@
     <string name="cancel">Atšaukti</string>
     <string name="licenses">Atvirojo kodo licencijos</string>
     <string name="call_back">Perskambinti</string>
+    <string name="support">Paremti</string>
+    <string name="support_intro">Au loup! yra nemokama ir sau nieko neprašo. Jei norite atsidėkoti, paremkite tikrus vilkus per vieną iš šių prancūziškų asociacijų, kurios juos gina (visos – CAP Loup kolektyvo steigėjos):</string>
+    <string name="support_tax" formatted="false">Visos priima aukas internetu kortele. Prancūzijoje 66 % jūsų aukos atskaitoma iš mokesčių — 5 € auka jums kainuoja apie 1,70 €.</string>
+    <string name="support_org_aspas_desc">Superka žemę, kad paverstų ją laukinės gamtos rezervatais, kuriuose draudžiama medžioti.</string>
+    <string name="support_org_ferus_desc">Vilkų, lokių ir lūšių specialistė; jos savanoriai padeda piemenims apsaugoti bandas.</string>
+    <string name="support_org_wwf_desc">Pasaulinė gamtos NVO; daro įtaką viešajai politikai, kad apsaugotų rūšis.</string>
+    <string name="support_donate">Aukoti</string>
 </resources>

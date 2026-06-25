@@ -40,4 +40,11 @@
     <string name="cancel">Hủy</string>
     <string name="licenses">Giấy phép nguồn mở</string>
     <string name="call_back">Gọi lại</string>
+    <string name="support">Ủng hộ</string>
+    <string name="support_intro">Au loup! miễn phí và không đòi hỏi gì cho riêng mình. Nếu bạn muốn đáp lại, hãy ủng hộ những con sói thật thông qua một trong các hiệp hội Pháp này, những tổ chức bảo vệ chúng (đều là thành viên sáng lập của liên minh CAP Loup):</string>
+    <string name="support_tax" formatted="false">Tất cả đều nhận quyên góp trực tuyến bằng thẻ. Tại Pháp, 66% khoản quyên góp của bạn được khấu trừ thuế — khoản quyên góp 5 € chỉ tốn của bạn khoảng 1,70 €.</string>
+    <string name="support_org_aspas_desc">Mua đất để biến thành các khu bảo tồn thiên nhiên hoang dã, nơi cấm săn bắn.</string>
+    <string name="support_org_ferus_desc">Chuyên gia về sói, gấu và linh miêu; các tình nguyện viên của tổ chức giúp người chăn cừu bảo vệ đàn của họ.</string>
+    <string name="support_org_wwf_desc">Tổ chức phi chính phủ về thiên nhiên toàn cầu; thúc đẩy chính sách công để bảo vệ các loài.</string>
+    <string name="support_donate">Quyên góp</string>
 </resources>

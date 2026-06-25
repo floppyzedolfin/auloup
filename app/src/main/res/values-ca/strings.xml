@@ -43,4 +43,11 @@
     <string name="cancel">Cancel·la</string>
     <string name="licenses">Llicències de codi obert</string>
     <string name="call_back">Torna a trucar</string>
+    <string name="support">Dona suport</string>
+    <string name="support_intro">Au loup! és gratuïta i no demana res per a ella mateixa. Si voleu donar alguna cosa a canvi, doneu suport als llops reals a través d\'una d\'aquestes associacions franceses que els defensen (totes membres fundadores del col·lectiu CAP Loup):</string>
+    <string name="support_tax" formatted="false">Totes accepten donatius en línia amb targeta. A França, el 66% del vostre donatiu és deduïble dels impostos — un donatiu de 5 € us costa al voltant d\'1,70 €.</string>
+    <string name="support_org_aspas_desc">Compra terrenys per convertir-los en reserves de vida salvatge on la caça està prohibida.</string>
+    <string name="support_org_ferus_desc">L\'especialista en llops, óssos i linxs; els seus voluntaris ajuden els pastors a protegir els seus ramats.</string>
+    <string name="support_org_wwf_desc">L\'ONG mundial de la natura; influeix en les polítiques públiques per protegir les espècies.</string>
+    <string name="support_donate">Fes un donatiu</string>
 </resources>

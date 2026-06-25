@@ -49,4 +49,11 @@
     <string name="cancel">Prekliči</string>
     <string name="licenses">Odprtokodne licence</string>
     <string name="call_back">Pokliči nazaj</string>
+    <string name="support">Podprite</string>
+    <string name="support_intro">Au loup! je brezplačen in zase ne zahteva ničesar. Če želite nekaj vrniti, podprite prave volkove prek enega od teh francoskih društev, ki jih ščitijo (vsa so ustanovne članice kolektiva CAP Loup):</string>
+    <string name="support_tax" formatted="false">Vsa sprejemajo donacije prek spleta s kartico. V Franciji je 66 % vaše donacije davčno odbitnih — donacija 5 € vas stane približno 1,70 €.</string>
+    <string name="support_org_aspas_desc">Odkupuje zemljišča in jih spreminja v naravne rezervate, kjer je lov prepovedan.</string>
+    <string name="support_org_ferus_desc">Specialistka za volkove, medvede in rise; njeni prostovoljci pomagajo pastirjem zaščititi črede.</string>
+    <string name="support_org_wwf_desc">Svetovna naravovarstvena nevladna organizacija; vpliva na javne politike za zaščito vrst.</string>
+    <string name="support_donate">Doniraj</string>
 </resources>

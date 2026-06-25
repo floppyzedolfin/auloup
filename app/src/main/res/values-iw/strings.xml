@@ -49,4 +49,11 @@
     <string name="cancel">ביטול</string>
     <string name="licenses">רישיונות קוד פתוח</string>
     <string name="call_back">התקשר בחזרה</string>
+    <string name="support">תמיכה</string>
+    <string name="support_intro">‏Au loup! היא בחינם ואינה מבקשת דבר לעצמה. אם תרצו לתת בחזרה, תמכו בזאבים אמיתיים דרך אחת מהעמותות הצרפתיות הללו המגינות עליהם (כולן חברות מייסדות בקואליציית CAP Loup):</string>
+    <string name="support_tax" formatted="false">כולן מקבלות תרומות מקוונות בכרטיס. בצרפת, 66% מהתרומה שלכם מוכרת לניכוי ממס — תרומה של 5 € עולה לכם כ-1.70 €.</string>
+    <string name="support_org_aspas_desc">רוכשת קרקעות כדי להפוך אותן לשמורות טבע שבהן הציד אסור.</string>
+    <string name="support_org_ferus_desc">המומחית לזאבים, דובים ושונרים; מתנדביה מסייעים לרועים להגן על עדריהם.</string>
+    <string name="support_org_wwf_desc">ארגון הטבע העולמי; משפיע על מדיניות ציבורית כדי להגן על מינים.</string>
+    <string name="support_donate">תרמו</string>
 </resources>

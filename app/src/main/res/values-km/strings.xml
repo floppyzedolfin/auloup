@@ -40,4 +40,11 @@
     <string name="cancel">បោះបង់</string>
     <string name="licenses">អាជ្ញាបណ្ណប្រភពកូដបើកចំហ</string>
     <string name="call_back">ហៅទៅវិញ</string>
+    <string name="support">គាំទ្រ</string>
+    <string name="support_intro">Au loup! គឺឥតគិតថ្លៃ ហើយមិនទាមទារអ្វីសម្រាប់ខ្លួនវាឡើយ។ បើអ្នកចង់ផ្តល់ត្រឡប់វិញ សូមគាំទ្រចចកពិតប្រាកដតាមរយៈសមាគមបារាំងណាមួយក្នុងចំណោមនេះ ដែលការពារពួកវា (ទាំងអស់ជាសមាជិកស្ថាបនិកនៃសម្ព័ន្ធ CAP Loup)៖</string>
+    <string name="support_tax" formatted="false">ទាំងអស់ទទួលការបរិច្ចាគតាមអ៊ីនធឺណិតដោយប័ណ្ណ។ នៅប្រទេសបារាំង 66% នៃការបរិច្ចាគរបស់អ្នកអាចកាត់ពន្ធបាន — ការបរិច្ចាគ 5 € ធ្វើឱ្យអ្នកចំណាយប្រហែល 1,70 €។</string>
+    <string name="support_org_aspas_desc">ទិញដីដើម្បីប្រែក្លាយជាតំបន់អភិរក្សសត្វព្រៃ ដែលហាមឃាត់ការបរបាញ់។</string>
+    <string name="support_org_ferus_desc">អ្នកជំនាញខាងចចក ខ្លាឃ្មុំ និងសត្វលីង; អ្នកស្ម័គ្រចិត្តរបស់ខ្លួនជួយគង្វាលការពារហ្វូងសត្វរបស់ពួកគេ។</string>
+    <string name="support_org_wwf_desc">អង្គការមិនមែនរដ្ឋាភិបាលធម្មជាតិពិភពលោក; ជំរុញគោលនយោបាយសាធារណៈដើម្បីការពារប្រភេទសត្វ។</string>
+    <string name="support_donate">បរិច្ចាគ</string>
 </resources>

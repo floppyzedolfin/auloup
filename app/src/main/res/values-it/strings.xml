@@ -43,4 +43,11 @@
     <string name="cancel">Annulla</string>
     <string name="licenses">Licenze open source</string>
     <string name="call_back">Richiama</string>
+    <string name="support">Sostieni</string>
+    <string name="support_intro">Au loup! è gratuita e non chiede nulla per sé. Se vuoi dare una mano, sostieni i lupi veri tramite una di queste associazioni francesi che li difendono (tutte membri fondatrici del collettivo CAP Loup):</string>
+    <string name="support_tax" formatted="false">Tutte accettano donazioni online con carta. In Francia, il 66% della tua donazione è detraibile dalle tasse — una donazione di 5 € ti costa circa 1,70 €.</string>
+    <string name="support_org_aspas_desc">Acquista terreni per trasformarli in riserve naturali dove la caccia è vietata.</string>
+    <string name="support_org_ferus_desc">La specialista di lupi, orsi e linci; i suoi volontari aiutano i pastori a proteggere le greggi.</string>
+    <string name="support_org_wwf_desc">L\'ONG mondiale per la natura; influenza le politiche pubbliche per proteggere le specie.</string>
+    <string name="support_donate">Dona</string>
 </resources>

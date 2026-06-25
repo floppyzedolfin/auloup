@@ -46,4 +46,11 @@
     <string name="cancel">Atcelt</string>
     <string name="licenses">Atvērtā pirmkoda licences</string>
     <string name="call_back">Atzvanīt</string>
+    <string name="support">Atbalstīt</string>
+    <string name="support_intro">Au loup! ir bez maksas un neko neprasa sev. Ja vēlies sniegt pretī, atbalsti īstus vilkus ar kādas no šīm franču biedrībām palīdzību, kuras tos aizstāv (visas ir kolektīva CAP Loup dibinātājas):</string>
+    <string name="support_tax" formatted="false">Visas pieņem ziedojumus tiešsaistē ar karti. Francijā 66 % no tava ziedojuma ir atskaitāmi no nodokļiem — 5 € ziedojums tev izmaksā aptuveni 1,70 €.</string>
+    <string name="support_org_aspas_desc">Uzpērk zemi, lai pārvērstu to savvaļas dzīvnieku rezervātos, kuros medības ir aizliegtas.</string>
+    <string name="support_org_ferus_desc">Vilku, lāču un lūšu speciāliste; tās brīvprātīgie palīdz ganiem aizsargāt savus ganāmpulkus.</string>
+    <string name="support_org_wwf_desc">Pasaules dabas NVO; ietekmē valsts politiku, lai aizsargātu sugas.</string>
+    <string name="support_donate">Ziedot</string>
 </resources>

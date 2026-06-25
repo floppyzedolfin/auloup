@@ -49,4 +49,11 @@
     <string name="cancel">Отмена</string>
     <string name="licenses">Лицензии открытого кода</string>
     <string name="call_back">Перезвонить</string>
+    <string name="support">Поддержать</string>
+    <string name="support_intro">Au loup! бесплатно и ничего не просит для себя. Если вы хотите отблагодарить, поддержите настоящих волков через одну из этих французских организаций, которые их защищают (все они — соучредители коллектива CAP Loup):</string>
+    <string name="support_tax" formatted="false">Все принимают пожертвования онлайн по карте. Во Франции 66 % вашего пожертвования вычитается из налогов — пожертвование в 5 € обходится вам примерно в 1,70 €.</string>
+    <string name="support_org_aspas_desc">Скупает земли, чтобы превращать их в заповедники дикой природы, где охота запрещена.</string>
+    <string name="support_org_ferus_desc">Специалист по волкам, медведям и рысям; её волонтёры помогают пастухам защищать стада.</string>
+    <string name="support_org_wwf_desc">Всемирная природоохранная организация; влияет на государственную политику ради защиты видов.</string>
+    <string name="support_donate">Пожертвовать</string>
 </resources>

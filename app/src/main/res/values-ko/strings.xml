@@ -40,4 +40,11 @@
     <string name="cancel">취소</string>
     <string name="licenses">오픈 소스 라이선스</string>
     <string name="call_back">다시 전화걸기</string>
+    <string name="support">후원하기</string>
+    <string name="support_intro">Au loup!는 무료이며 자신을 위해 아무것도 요구하지 않습니다. 보답하고 싶으시다면, 늑대를 지키는 다음 프랑스 단체(모두 CAP Loup 연합의 창립 회원) 중 한 곳을 통해 진짜 늑대를 후원해 주세요.</string>
+    <string name="support_tax" formatted="false">모두 카드로 온라인 기부가 가능합니다. 프랑스에서는 기부금의 66%가 세액 공제 대상이라, 5 € 기부 시 실제 부담은 약 1.70 € 입니다.</string>
+    <string name="support_org_aspas_desc">토지를 사들여 사냥이 금지된 야생동물 보호구역으로 만듭니다.</string>
+    <string name="support_org_ferus_desc">늑대, 곰, 스라소니 전문 단체로, 자원봉사자들이 목동들이 가축을 보호하도록 돕습니다.</string>
+    <string name="support_org_wwf_desc">세계적인 자연 보호 NGO로, 종을 보호하기 위해 공공 정책에 영향을 미칩니다.</string>
+    <string name="support_donate">기부하기</string>
 </resources>

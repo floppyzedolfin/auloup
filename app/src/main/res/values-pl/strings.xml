@@ -49,4 +49,11 @@
     <string name="cancel">Anuluj</string>
     <string name="licenses">Licencje open source</string>
     <string name="call_back">Oddzwoń</string>
+    <string name="support">Wsparcie</string>
+    <string name="support_intro">Au loup! jest darmowa i niczego dla siebie nie żąda. Jeśli chcesz się odwdzięczyć, wesprzyj prawdziwe wilki za pośrednictwem jednego z tych francuskich stowarzyszeń, które ich bronią (wszystkie są członkami założycielami kolektywu CAP Loup):</string>
+    <string name="support_tax" formatted="false">Wszystkie przyjmują darowizny online kartą. We Francji 66% darowizny można odliczyć od podatku — darowizna w wysokości 5 € kosztuje Cię około 1,70 €.</string>
+    <string name="support_org_aspas_desc">Wykupuje ziemię, by tworzyć rezerwaty dzikiej przyrody, na których obowiązuje zakaz polowań.</string>
+    <string name="support_org_ferus_desc">Specjalista od wilków, niedźwiedzi i rysi; jego wolontariusze pomagają pasterzom chronić stada.</string>
+    <string name="support_org_wwf_desc">Światowa organizacja pozarządowa na rzecz przyrody; wpływa na politykę publiczną, by chronić gatunki.</string>
+    <string name="support_donate">Przekaż darowiznę</string>
 </resources>

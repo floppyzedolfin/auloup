@@ -43,4 +43,11 @@
     <string name="cancel">منسوخ کریں</string>
     <string name="licenses">اوپن سورس لائسنسز</string>
     <string name="call_back">واپس کال کریں</string>
+    <string name="support">معاونت کریں</string>
+    <string name="support_intro">Au loup! مفت ہے اور اپنے لیے کچھ نہیں مانگتی۔ اگر آپ کچھ واپس دینا چاہتے ہیں تو حقیقی بھیڑیوں کی مدد ان فرانسیسی انجمنوں میں سے کسی ایک کے ذریعے کریں جو ان کا دفاع کرتی ہیں (سب CAP Loup اتحاد کی بانی رکن ہیں):</string>
+    <string name="support_tax" formatted="false">سب کارڈ کے ذریعے آن لائن عطیہ قبول کرتی ہیں۔ فرانس میں آپ کے عطیے کا 66% ٹیکس سے کٹوتی کے قابل ہے — €5 کا عطیہ آپ کو تقریباً €1.70 کا پڑتا ہے۔</string>
+    <string name="support_org_aspas_desc">زمین خرید کر اسے جنگلی حیات کے ذخائر میں بدلتی ہے جہاں شکار ممنوع ہے۔</string>
+    <string name="support_org_ferus_desc">بھیڑیوں، ریچھوں اور لِنکس کی ماہر؛ اس کے رضاکار چرواہوں کی ان کے ریوڑ کی حفاظت میں مدد کرتے ہیں۔</string>
+    <string name="support_org_wwf_desc">فطرت کی عالمی این جی او؛ نسلوں کے تحفظ کے لیے عوامی پالیسیوں پر اثر ڈالتی ہے۔</string>
+    <string name="support_donate">عطیہ دیں</string>
 </resources>

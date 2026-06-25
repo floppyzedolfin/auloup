@@ -43,4 +43,11 @@
     <string name="cancel">રદ કરો</string>
     <string name="licenses">ઓપન-સોર્સ લાઇસન્સ</string>
     <string name="call_back">પાછા કૉલ કરો</string>
+    <string name="support">સહયોગ</string>
+    <string name="support_intro">Au loup! મફત છે અને પોતાના માટે કંઈ માગતી નથી. જો તમે કંઈક પાછું આપવા માગતા હો, તો વાસ્તવિક વરુઓને બચાવતી આ ફ્રેન્ચ સંસ્થાઓમાંથી એક દ્વારા તેમને ટેકો આપો (બધી CAP Loup સામૂહિક સંગઠનની સ્થાપક સભ્ય છે):</string>
+    <string name="support_tax" formatted="false">બધી ઑનલાઇન કાર્ડ દ્વારા દાન સ્વીકારે છે. ફ્રાન્સમાં, તમારા દાનનો 66% કરમાંથી કપાતપાત્ર છે — 5 €નું દાન તમને આશરે 1,70 € પડે છે.</string>
+    <string name="support_org_aspas_desc">જમીન ખરીદે છે જેને વન્યજીવ અભયારણ્યમાં ફેરવી શકાય, જ્યાં શિકાર પર પ્રતિબંધ છે.</string>
+    <string name="support_org_ferus_desc">વરુ, રીંછ અને લિન્ક્સની નિષ્ણાત; તેના સ્વયંસેવકો ભરવાડોને તેમના ટોળાંની રક્ષા કરવામાં મદદ કરે છે.</string>
+    <string name="support_org_wwf_desc">પ્રકૃતિ માટેની વૈશ્વિક NGO; પ્રજાતિઓની રક્ષા માટે જાહેર નીતિઓ પર પ્રભાવ પાડે છે.</string>
+    <string name="support_donate">દાન કરો</string>
 </resources>

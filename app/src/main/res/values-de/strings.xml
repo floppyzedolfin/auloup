@@ -44,4 +44,11 @@
     <string name="cancel">Abbrechen</string>
     <string name="licenses">Open-Source-Lizenzen</string>
     <string name="call_back">Zurückrufen</string>
+    <string name="support">Unterstützen</string>
+    <string name="support_intro">Au loup! ist kostenlos und verlangt nichts für sich selbst. Wenn du etwas zurückgeben möchtest, unterstütze echte Wölfe über einen dieser französischen Verbände, die sie verteidigen (alle Gründungsmitglieder des Kollektivs CAP Loup):</string>
+    <string name="support_tax" formatted="false">Alle nehmen Online-Spenden per Karte entgegen. In Frankreich sind 66 % deiner Spende steuerlich absetzbar — eine Spende von 5 € kostet dich etwa 1,70 €.</string>
+    <string name="support_org_aspas_desc">Kauft Land auf, um es in Naturschutzgebiete umzuwandeln, in denen die Jagd verboten ist.</string>
+    <string name="support_org_ferus_desc">Der Spezialist für Wölfe, Bären und Luchse; seine Freiwilligen helfen Hirten, ihre Herden zu schützen.</string>
+    <string name="support_org_wwf_desc">Die weltweite Naturschutz-NGO; nimmt Einfluss auf die Politik, um Arten zu schützen.</string>
+    <string name="support_donate">Spenden</string>
 </resources>

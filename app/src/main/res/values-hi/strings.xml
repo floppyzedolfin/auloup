@@ -43,4 +43,11 @@
     <string name="cancel">रद्द करें</string>
     <string name="licenses">ओपन-सोर्स लाइसेंस</string>
     <string name="call_back">वापस कॉल करें</string>
+    <string name="support">सहयोग करें</string>
+    <string name="support_intro">Au loup! मुफ़्त है और अपने लिए कुछ नहीं मांगती। अगर आप कुछ लौटाना चाहते हैं, तो असली भेड़ियों का समर्थन इन फ़्रेंच संस्थाओं में से किसी एक के ज़रिए करें जो उनकी रक्षा करती हैं (सभी CAP Loup सामूहिक की संस्थापक सदस्य हैं):</string>
+    <string name="support_tax" formatted="false">सभी ऑनलाइन कार्ड से दान स्वीकार करती हैं। फ़्रांस में, आपके दान का 66% कर-कटौती योग्य है — 5 € का दान आपको लगभग 1,70 € पड़ता है।</string>
+    <string name="support_org_aspas_desc">ज़मीन खरीदती है ताकि उसे वन्यजीव अभयारण्यों में बदला जा सके, जहाँ शिकार पर प्रतिबंध है।</string>
+    <string name="support_org_ferus_desc">भेड़ियों, भालुओं और लिंक्स की विशेषज्ञ; इसके स्वयंसेवक चरवाहों को उनके झुंडों की रक्षा में मदद करते हैं।</string>
+    <string name="support_org_wwf_desc">प्रकृति के लिए वैश्विक NGO; प्रजातियों की रक्षा के लिए सार्वजनिक नीतियों पर प्रभाव डालती है।</string>
+    <string name="support_donate">दान करें</string>
 </resources>

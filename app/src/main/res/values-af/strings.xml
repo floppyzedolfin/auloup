@@ -43,4 +43,11 @@
     <string name="cancel">Kanselleer</string>
     <string name="licenses">Oopbron-lisensies</string>
     <string name="call_back">Bel terug</string>
+    <string name="support">Ondersteun</string>
+    <string name="support_intro">Au loup! is gratis en vra niks vir homself nie. As jy iets wil teruggee, ondersteun werklike wolwe deur een van hierdie Franse verenigings wat hulle verdedig (almal stigterslede van die CAP Loup-kollektief):</string>
+    <string name="support_tax" formatted="false">Almal aanvaar aanlyn skenkings per kaart. In Frankryk is 66% van jou skenking aftrekbaar van belasting — \'n skenking van €5 kos jou ongeveer €1,70.</string>
+    <string name="support_org_aspas_desc">Koop grond op om dit in natuurreservate te omskep waar jag verbied is.</string>
+    <string name="support_org_ferus_desc">Die spesialis vir wolwe, bere en losse; sy vrywilligers help skaapwagters om hul kuddes te beskerm.</string>
+    <string name="support_org_wwf_desc">Die wêreldwye natuur-NRO; dring aan op openbare beleid om spesies te beskerm.</string>
+    <string name="support_donate">Skenk</string>
 </resources>

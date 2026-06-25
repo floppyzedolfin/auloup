@@ -46,4 +46,11 @@
     <string name="cancel">Odustani</string>
     <string name="licenses">Licence otvorenog koda</string>
     <string name="call_back">Nazovi</string>
+    <string name="support">Podrži</string>
+    <string name="support_intro">Au loup! je besplatna i ne traži ništa za sebe. Ako želite uzvratiti, podržite prave vukove preko jedne od ovih francuskih udruga koje ih brane (sve su osnivačice kolektiva CAP Loup):</string>
+    <string name="support_tax" formatted="false">Sve primaju donacije online karticom. U Francuskoj se 66 % vaše donacije odbija od poreza — donacija od 5 € košta vas oko 1,70 €.</string>
+    <string name="support_org_aspas_desc">Otkupljuje zemljište kako bi ga pretvorila u rezervate divljine u kojima je lov zabranjen.</string>
+    <string name="support_org_ferus_desc">Stručnjak za vukove, medvjede i risove; njezini volonteri pomažu pastirima zaštititi stada.</string>
+    <string name="support_org_wwf_desc">Svjetska udruga za prirodu; utječe na javne politike radi zaštite vrsta.</string>
+    <string name="support_donate">Doniraj</string>
 </resources>

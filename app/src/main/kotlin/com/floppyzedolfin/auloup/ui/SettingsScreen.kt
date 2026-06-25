@@ -16,6 +16,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.DropdownMenu
 import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.Icon
+import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.ListItem
 import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
@@ -44,6 +45,11 @@ internal fun SettingsScreen(repository: PrefixRepository, onBack: () -> Unit) {
     var showLicenses by rememberSaveable { mutableStateOf(false) }
     if (showLicenses) {
         LicensesScreen(onBack = { showLicenses = false })
+        return
+    }
+    var showSupport by rememberSaveable { mutableStateOf(false) }
+    if (showSupport) {
+        SupportScreen(onBack = { showSupport = false })
         return
     }
     val context = LocalContext.current
@@ -163,7 +169,22 @@ internal fun SettingsScreen(repository: PrefixRepository, onBack: () -> Unit) {
                     }
                 },
             )
-            // 4. Open-source licenses
+            // 4. Support — donate to wildlife associations (not-for-profit app)
+            ListItem(
+                colors = transparentListItemColors(),
+                modifier = Modifier.clickable { showSupport = true },
+                leadingContent = {
+                    // A purple heart, not the generic external-link glyph: this is
+                    // about giving back to wolves, and the heart reads warmer.
+                    Icon(
+                        painter = painterResource(R.drawable.ic_favorite),
+                        contentDescription = null,
+                        tint = MaterialTheme.colorScheme.primary,
+                    )
+                },
+                headlineContent = { Text(stringResource(R.string.support)) },
+            )
+            // 5. Open-source licenses
             ListItem(
                 colors = transparentListItemColors(),
                 modifier = Modifier.clickable { showLicenses = true },

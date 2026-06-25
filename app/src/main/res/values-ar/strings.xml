@@ -55,4 +55,11 @@
     <string name="cancel">إلغاء</string>
     <string name="licenses">تراخيص المصدر المفتوح</string>
     <string name="call_back">إعادة الاتصال</string>
+    <string name="support">الدعم</string>
+    <string name="support_intro">‏Au loup! مجاني ولا يطلب شيئًا لنفسه. إذا أردت رد الجميل، ادعم الذئاب الحقيقية من خلال إحدى هذه الجمعيات الفرنسية التي تدافع عنها (وكلها أعضاء مؤسِّسون في تجمّع CAP Loup):</string>
+    <string name="support_tax" formatted="false">‏تتلقى جميعها التبرعات عبر الإنترنت بالبطاقة. في فرنسا، 66% من تبرعك قابل للخصم الضريبي — تبرع بقيمة €5 يكلفك نحو €1.70.</string>
+    <string name="support_org_aspas_desc">تشتري الأراضي لتحويلها إلى محميات للحياة البرية يُمنع فيها الصيد.</string>
+    <string name="support_org_ferus_desc">المختصة بالذئاب والدِّببة والوشق؛ يساعد متطوعوها الرعاة على حماية قطعانهم.</string>
+    <string name="support_org_wwf_desc">المنظمة العالمية غير الحكومية للطبيعة؛ تؤثر في السياسات العامة لحماية الأنواع.</string>
+    <string name="support_donate">تبرّع</string>
 </resources>

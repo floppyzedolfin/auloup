@@ -43,4 +43,11 @@
     <string name="cancel">අවලංගු කරන්න</string>
     <string name="licenses">විවෘත මූලාශ්‍ර බලපත්‍ර</string>
     <string name="call_back">ආපසු අමතන්න</string>
+    <string name="support">සහාය වන්න</string>
+    <string name="support_intro">Au loup! නොමිලේ වන අතර තමන් වෙනුවෙන් කිසිවක් ඉල්ලන්නේ නැත. ඔබට ආපසු දීමට අවශ්‍ය නම්, වෘකයන් ආරක්ෂා කරන මෙම ප්‍රංශ සංගම්වලින් එකක් හරහා සැබෑ වෘකයන්ට සහාය වන්න (සියල්ලම CAP Loup සාමූහිකයේ ආරම්භක සාමාජිකයන් වේ):</string>
+    <string name="support_tax" formatted="false">සියල්ලම කාඩ්පතෙන් මාර්ගගතව පරිත්‍යාග භාර ගනී. ප්‍රංශයේදී, ඔබේ පරිත්‍යාගයෙන් 66% ක් බදුවලින් අඩු කළ හැකිය — € 5 ක පරිත්‍යාගයක් ඔබට ආසන්න වශයෙන් € 1.70 ක් වැය වේ.</string>
+    <string name="support_org_aspas_desc">දඩයම තහනම් වන වනජීවී රක්ෂිත බවට පත් කිරීමට ඉඩම් මිලට ගනී.</string>
+    <string name="support_org_ferus_desc">වෘකයන්, වලසුන් සහ ලින්ක්ස් සතුන් පිළිබඳ විශේෂඥයා; එහි ස්වේච්ඡා සේවකයන් රැළවල් ආරක්ෂා කිරීමට එඬේරුන්ට උපකාර කරයි.</string>
+    <string name="support_org_wwf_desc">ලෝක ස්වභාවධර්ම රාජ්‍ය නොවන සංවිධානය; විශේෂ ආරක්ෂා කිරීම සඳහා රාජ්‍ය ප්‍රතිපත්ති වෙත බලපෑම් කරයි.</string>
+    <string name="support_donate">පරිත්‍යාග කරන්න</string>
 </resources>
